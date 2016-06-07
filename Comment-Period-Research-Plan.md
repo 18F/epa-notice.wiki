@@ -1,19 +1,9 @@
-**BACKGROUND**
-
-- Phase 1: Generative research - What do our users need? What are we going to build?
-  - Original research plan (Link TBD)
-  - Findings (Link TBD)
-  - Workshop with EPA and roadmap (Link TBD)
-- Phase 2: Testing the tool - Does the tool we are building work for our users?
-  - Findings (Link TBD)
-- Phase 3: Will commenters use the tool during the open comment period? Starting NOW!
-
-**PHASE 3**
 # Open Comment Period - Is eRegulations notice & comment a success?
+**PHASE 3**
 
-#### Questions to answer
+## Questions to answer
 
-##### External users - Frequent commenters and the general public
+#### External users - Frequent commenters and the general public
 - **Are commenters using eRegs Notice and Comment to submit comments to EPA,** or are they sticking with what they are used to?
   - **Why** are they, or aren’t they using the tool?
   - If they are using the tool:
@@ -24,13 +14,13 @@
     - Is something missing that is impeding their commenting effort?
 
 
-##### Internal users - Rule writers and contractors sorting comments
+#### Internal users - Rule writers and contractors sorting comments
 - Is it **easier and faster to sort comments** presented in this new format?
 - What differences are see between the comments coming in for this rule and comments collected in previous rulemakings?
 - Will this save them time and money? How much? 
 
 
-#### Variables
+## Variables
 
 - Number of comments 
   - We could get anywhere between 10 and 200.
@@ -40,23 +30,23 @@
   - Many frequent commenters are not commenting for themselves, meaning they need to get various levels of sign off from various people or groups of people before submitting their comments.
 
 
-#### Types of research we can do
+## Types of research we can do
 
-##### Interviews with users and internal staff
+#### Interviews with users and internal staff
 - **External users** -
     - Using ethn.io, we can catch people at the beginning of their process and at the very end. By sitting down and talking to people about their experiences before and after their comment is submitted, will help us to gain insight and answer some of the above questions.
 - **Internal users** - 
     - Ask someone sorting comments how the new format is working or not working for them. 
 - Interview discussion guides (Link TBD)
 
-##### Usability testing
+#### Usability testing
 - **External users** - 
     - _If at all possible_ - Ask users to submit their comments while we watch.
     - _More likely_ - After commenters have submitted their comments to EPA, in a user interview, ask users to walk us through how they submitted their comment.
 - **Internal users** - Ask someone sorting comments to sort a few while we observe. (This can probably be done at the same time as the more general interview.) 
 
 
-##### Diary study
+#### Diary study
 **Goal** - Catch commenters “in the moment” as opposed to before or after the full actions are complete.
 - _External users_
     - 3-6 users
@@ -69,7 +59,7 @@
     - Once a day email participants 3-4 questions about how many comments were sorted, how easy were they to sort, any issues? Quality of comments?
 
 
-#### Research timeline
+## Research timeline
 
 **July XX, 2016** - Rule is published in the Federal Register and the comment period OPENS! 
 
@@ -100,3 +90,15 @@
 - Final interviews if people who completed their comment at the last minute (first few days)
 - _If diary study_ - Final interviews with diary study participants.
 - SYNTHESIS and ANALYSIS and report creation
+
+---
+
+#### General background
+
+- **Phase 1:** Generative research - What do our users need? What are we going to build?
+  - Original research plan (Link TBD)
+  - Findings (Link TBD)
+  - Workshop with EPA and roadmap (Link TBD)
+- **Phase 2:** Testing the tool - Does the tool we are building work for our users?
+  - Findings (Link TBD)
+- **Phase 3:** Will commenters use the tool during the open comment period? Starting NOW!

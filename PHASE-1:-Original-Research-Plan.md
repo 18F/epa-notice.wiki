@@ -43,7 +43,7 @@ From the previous two phases, we will have a solid foundation of interview notes
 - **Phase 1:** Generative research 
   - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) < You are here!
   - Findings (Link TBD)
-  - Workshop with EPA and roadmap (Link TBD)
+  - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories)
 - **Phase 2:** Testing the tool 
   - Findings (Link TBD)
 - **Phase 3:** Success?

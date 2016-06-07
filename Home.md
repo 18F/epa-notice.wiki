@@ -9,4 +9,4 @@ Welcome to the notice-and-comment wiki!
 - Findings
 
 #### Phase 3: Will commenters use the tool during the open comment period? 
-- Comment period research plan
+- [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/Comment-Period-Research-Plan#open-comment-period---is-eregulations-notice--comment-a-success)

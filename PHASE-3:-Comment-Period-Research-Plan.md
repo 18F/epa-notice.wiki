@@ -95,7 +95,7 @@
 #### General background
 
 - **Phase 1:** Generative research - What do our users need? What are we going to build?
-  - Original research plan (Link TBD)
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan)
   - Findings (Link TBD)
   - Workshop with EPA and roadmap (Link TBD)
 - **Phase 2:** Testing the tool - Does the tool we are building work for our users?

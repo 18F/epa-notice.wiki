@@ -1,5 +1,4 @@
 # Open Comment Period - Is eRegulations notice & comment a success?
-**PHASE 3**
 
 ## Questions to answer
 

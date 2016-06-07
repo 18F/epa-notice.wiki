@@ -95,7 +95,7 @@
 ##### General background
 
 - **Phase 1:** Generative research 
-  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) < You are here!
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) 
   - Findings (Link TBD)
   - Workshop with EPA and roadmap (Link TBD)
 - **Phase 2:** Testing the tool 

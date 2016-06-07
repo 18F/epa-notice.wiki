@@ -38,13 +38,13 @@ From the previous two phases, we will have a solid foundation of interview notes
 
 ---
 
-#### General background
+##### General background
 
-- **Phase 1:** Generative research - What do our users need? What are we going to build?
+- **Phase 1:** Generative research 
   - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) < You are here!
   - Findings (Link TBD)
   - Workshop with EPA and roadmap (Link TBD)
-- **Phase 2:** Testing the tool - Does the tool we are building work for our users?
+- **Phase 2:** Testing the tool 
   - Findings (Link TBD)
-- **Phase 3:** Will commenters use the tool during the open comment period?
+- **Phase 3:** Success?
   - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan)

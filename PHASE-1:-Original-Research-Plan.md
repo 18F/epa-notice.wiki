@@ -35,3 +35,16 @@ This phase will end with a synthesis workshop that will include the whole team. 
 
 #### Phase 3: Synthesis & recommendations
 From the previous two phases, we will have a solid foundation of interview notes, observations, and artifacts (documents, photos, and process indicators) to build on. From these, we will find patterns in the research through an iterative process of grouping similar research responses and observations. These patterns will drive creation of concept sketches and prototype user flows.
+
+---
+
+#### General background
+
+- **Phase 1:** Generative research - What do our users need? What are we going to build?
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) < You are here!
+  - Findings (Link TBD)
+  - Workshop with EPA and roadmap (Link TBD)
+- **Phase 2:** Testing the tool - Does the tool we are building work for our users?
+  - Findings (Link TBD)
+- **Phase 3:** Will commenters use the tool during the open comment period?
+  - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan)

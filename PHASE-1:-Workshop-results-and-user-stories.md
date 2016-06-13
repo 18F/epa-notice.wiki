@@ -173,7 +173,7 @@ Using the list of problem areas identified by the user research, we voted on wha
 
 - **Phase 1:** Generative research 
   - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) 
-  - Findings (Link TBD)
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Findings)
   - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories) < You are here!
 - **Phase 2:** Testing the tool 
   - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)

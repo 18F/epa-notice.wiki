@@ -1,4 +1,4 @@
-Welcome to the notice-and-comment wiki!
+Welcome to the notice-and-comment research wiki!
 
 #### Phase 1: Generative research
 _What do our users need? What are we going to build?_

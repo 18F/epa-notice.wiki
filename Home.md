@@ -3,7 +3,7 @@ Welcome to the notice-and-comment wiki!
 #### Phase 1: Generative research
 _What do our users need? What are we going to build?_
 - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan)
-- Findings
+- [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Findings)
 - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories)
 
 #### Phase 2: Testing the tool

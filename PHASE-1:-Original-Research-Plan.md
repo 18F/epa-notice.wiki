@@ -45,6 +45,6 @@ From the previous two phases, we will have a solid foundation of interview notes
   - Findings (Link TBD)
   - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories)
 - **Phase 2:** Testing the tool 
-  - Findings (Link TBD)
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)
 - **Phase 3:** Success?
   - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan)

@@ -126,9 +126,9 @@ _[coming soon]_
 ##### General background
 
 - **Phase 1:** Generative research 
-  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) < You are here!
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) 
   - Findings (Link TBD)
-  - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories)
+  - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories) < You are here!
 - **Phase 2:** Testing the tool 
   - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)
 - **Phase 3:** Success?

@@ -1,1 +1,1 @@
-![](https://github.com/eregs/notice-and-comment/files/312384/EPA.N.C.Workshop.3-8.1.pdf)
+https://github.com/eregs/notice-and-comment/files/312384/EPA.N.C.Workshop.3-8.1.pdf

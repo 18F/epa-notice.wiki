@@ -1,4 +1,4 @@
-![Spectrum of Users](https://cloud.githubusercontent.com/assets/4267825/16014181/2102ddf0-315e-11e6-8dc2-3b97982d95cd.png)# Notice & Comment Workshop 3/8
+Notice & Comment Workshop 3/8
 #### Main question: Based on our user research, what do we want to build?
 
 ## Research findings / readout
@@ -9,7 +9,7 @@ We went through the research findings we’ve found through the last few weeks o
 - 11 internal agency staff across EPA, CFPB, and the FCC
 - 18 external users split across the spectrum of users:
 
-_[image coming soon]_
+![Spectrum of Users](https://cloud.githubusercontent.com/assets/4267825/16014181/2102ddf0-315e-11e6-8dc2-3b97982d95cd.png)
 
 **Internal staff problem areas**
 
@@ -46,23 +46,25 @@ These two processes are the most time consuming for the agency staff. Sorting co
 
 **Set up:** Based on the problem areas listed above, everyone in the room and on the phone was asked to sketch ideas for 7 minutes. When those 7 minutes were up, we went issue by issue around the room to discuss the sketches and ideas that came out of the exercise.
 
-#### Some prominent sketches:
+### Some prominent sketches:
 
-**Feedback loop**
+#### Feedback loop
 
-_[image coming soon]_
+![Feedback loop sketch](https://cloud.githubusercontent.com/assets/4267825/16014229/64dee7d0-315e-11e6-8e64-44d7638a2c15.png)
 
-Feedback loop sketches revolved around giving the commenter more context as to what they should expect next in the process beyond a receipt notice. In addition to the sketch above, we had discussion of:
+**Feedback loop sketches revolved around giving the commenter more context as to what they should expect next in the process beyond a receipt notice. In addition to the sketch above, we had discussion of:**
 
 - “Upon completion of comment, a notice would be provided that states: A helpful explanation would go here, particularly for novice commenters which provides info re: next steps in the process so they don’t feel left in the dark.”
 
 - Give every commenter a tracking number they can check back with. They could also potentially click a box that allows them to be notified when the action/rule reaches the next stage. “e.g. If comment is on a proposed rule, they are notified by email (w/ hyperlink) when the final rule and response to comment come out.”
 
-**Forms of commenting**
+#### Forms of commenting
 
-_[image coming soon]_
+![Forms of commenting sketches 1](https://cloud.githubusercontent.com/assets/4267825/16014275/95b3c326-315e-11e6-9e04-0b200323fe12.png)
 
-Forms of commenting sketches revolved around a few different areas:
+![Forms of commenting sketches 2](https://cloud.githubusercontent.com/assets/4267825/16014276/979b99d4-315e-11e6-9bb1-6fc98a6aa249.png)
+
+**Forms of commenting sketches revolved around a few different areas:**
 
 - Make it really easy for the user to comment on specific sections of the rule and allow for them to connect their own comment to parts of the rule.
 
@@ -73,27 +75,27 @@ Forms of commenting sketches revolved around a few different areas:
 - We can ask more direct questions. We know PRA and other rules make this difficult, but we discussed how pulling out questions in the rule may help commenters respond.
 
 
-**Missing context**
+#### Missing context
 
-_[image coming soon]_
+![Missing context sketches 1](https://cloud.githubusercontent.com/assets/4267825/16014336/c825ebfe-315e-11e6-8f21-61e6992bc0ea.png)
 
 We can give users context in many ways. A few we discussed were around using the right sidebar to pull out important aspects of the rule along with highlighting where users are asked to comment. 
 
-_[image coming soon]_
+![Missing context sketches 2](https://cloud.githubusercontent.com/assets/4267825/16014394/f46eba7e-315e-11e6-8a17-c9ac7dd252e2.png)
 
 In addition, we could potentially show commenters and agency staff visually what parts of the rule are getting the most comments.
 
-**Effective comments**
+#### Effective comments
 
-_[image coming soon]_
+![Effective comments sketching 1](https://cloud.githubusercontent.com/assets/4267825/16014419/0c657942-315f-11e6-9fd8-57f0cbbf8dd1.png)
 
 To promote effective commenting, we could provide a template or checklist for users to read/use before, during, or after they write their comment.
 
-_[image coming soon]_
+![Effective comments sketching 2](https://cloud.githubusercontent.com/assets/4267825/16014447/1f17f7f4-315f-11e6-9c20-52bba8ef976c.png)
 
 Similarly, we could pull the parts of the preamble or rule they are commenting on into their comment to help avoid getting side-tracked.
 
-**Goals that stemmed from the group discussion:**
+#### Goals that stemmed from the group discussion:
 
 - We want to make it easier for everyone, but especially, more of the general public to comment. However, we want to guide them through the process so that their comments add value to the agency’s decision making process.
 

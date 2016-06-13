@@ -8,7 +8,7 @@ _What do our users need? What are we going to build?_
 
 #### Phase 2: Testing the tool
 _Does the tool we are building work for our users?_
-- Findings
+- [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)
 
 #### Phase 3: Success?
 _Will commenters use the tool during the open comment period?_ 

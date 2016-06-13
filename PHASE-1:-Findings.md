@@ -180,7 +180,18 @@ _Differences in behaviors:_
 
 **"It seems inefficient to be filing written comments when I know EPA is going to cut them up and put them in different buckets. If they would indicate to me how they do that, I would file them in a way that makes it easier for them."**
 
+---
 
+##### General background
+
+- **Phase 1:** Generative research 
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) 
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Findings) < You are here!
+  - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories)
+- **Phase 2:** Testing the tool 
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)
+- **Phase 3:** Success?
+  - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan)
 
 
 

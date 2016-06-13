@@ -1,4 +1,4 @@
-# Notice & Comment Workshop 3/8
+![Spectrum of Users](https://cloud.githubusercontent.com/assets/4267825/16014181/2102ddf0-315e-11e6-8dc2-3b97982d95cd.png)# Notice & Comment Workshop 3/8
 #### Main question: Based on our user research, what do we want to build?
 
 ## Research findings / readout

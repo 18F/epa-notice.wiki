@@ -45,3 +45,16 @@
 
 - **External links:**
   - Wants to refer to other CFR citations or USC citations. Helps users have all the context they need to write a good, legal comment. [Lawyers are already trained to find these documents in other ways, but making it easier would enhance their experience and trust in the tool.]
+
+---
+
+##### General background
+
+- **Phase 1:** Generative research 
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) 
+  - Findings (Link TBD)
+  - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories) 
+- **Phase 2:** Testing the tool 
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings) < You are here!
+- **Phase 3:** Success?
+  - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan) 

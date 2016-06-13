@@ -119,7 +119,51 @@ Using the list of problem areas identified by the user research, we voted on wha
 
 ## User stories
 
-_[coming soon]_
+**Forms of commenting**
+
+- As a commenter, I want to be able to view and read the entire preamble of the Notice of Proposed Rulemaking so that I can fully understand the proposal.
+- As a commenter, I want to be able to view the changes between the current regulation and the new proposed changes so that I can see what has changed and focus my energy on the differences.
+- As a commenter, I want to be able to jump around through sections of the rule when one is referenced by another so that I can quickly navigate through the sections.
+- As a commenter, I want to be able to answer a direct question the agency is asking in the rule so that I can provide effective feedback to the regulator’s needs and to make my voice heard.
+- As a commenter, I want to be able to comment on any part of the proposed rule that I want so that I can register my voice clearly on the proper part of the regulation or proposed rule. This will provide clear context for regulators to understand.
+- As a member of the agency who has to sort comments, I want to know where in the rule the commenter was when they submitted their comments so that I can better sort the comments into buckets.
+- As a professional commenter, I want to be able to string different comments together so that I can tell one overall story through different issues.
+- As a member of the agency staff, I want to collect some information on the commenter/organization so that I can understand whom these comments are coming from.
+- As a rule writer, I want to present the proposal in a way that clearly points out the part of the proposal I’m looking for comment on so that it is easier for commenters to understand what I’m asking and stay on track in their comments.
+- As a commenter, I want to be able to upload other documents such as excel/csv files so that I can support my claims with data.
+
+**Missing context**
+
+- As a commenter, I want to be able to see documents that are referenced in the rule so that I can understand the context and evidence, specially if they are being used as foundations to the rule’s argument or referenced for historic reasons.
+- As a commenter, I want to know when the comment period ends, and how much time I have left to comment, so that I can plan when to drop comments.
+- As a commenter, I want to understand what other supporting documents the agency has included in their docket so that it can help me understand the context and motivations around changes in the rule.
+- As a commenter, I want to understand the current published regulation so that I can understand what’s changing in the proposal.
+- As a commenter, I want to know how the agency plans to organize and track my comments so that I can write my comment to make it easiest for them to understand my views. 
+- As a member of the agency who has to sort these comments, I want a tool that will help automatically organize them using Natural Language Processing or a similar technology so that I can focus on analysis.
+- As a member of the agency who has to sort these comments, I want the ability to digitize and cross reference all comments to remove duplicates sent in paper, CD and through the web form so that I can organize them, save time and focus on analysis and responding to comments.
+- As a commenter or as an analyst, I want to be able to sort through the comments easily so I can see what different people and groups are saying on the subject.
+
+**Effective commenting**
+
+- As a member of the agency who has to respond to comments, I want less comments that express short opinions (i.e. “This sucks.” or “I argee.”) and more substantive comments so that we improve the signal to noise ratio and get valuable, constructive feedback.
+- As a commenter, I want to understand how to write an effective comment so that the agency hears and uses what I have to say.
+- As a member of the agency who manages comments, I want to not have to do any extra work or training to get members of the public to intuitively understand how to comment, so that I can do my job easier and faster and more effectively.
+
+**Feedback loop**
+
+- As a commenter, I want to be notified that my comment was submitted successfully to the agency, so that I feel my voice has been heard.
+  - Informative confirmation screen
+- As a commenter, I want to be notified when my comment has been cleared and posted, so that I can be assured my voice has been heard and I know other commenters can see it.
+- As a commenter, I want to see my comment in relation to everyone else’s comments, so that I can see how other’s feel in relation to my views.
+- As a commenter, I want to know when the comment period is closing so that I’ll know when my comment will be posted and when the deadline to submit is by.
+- As a commenter, I want to know when the next action or rule is published so that I check to see how the agency responded to my comment..
+
+
+**Open discussion (out of scope for this pilot)**
+
+- As an employee of an advocacy group, I want to be able to send members a link to my organization’s comment so that they can respond and add their thoughts and the agency can get a more personalized view of my member’s thoughts on the subject and I don’t have to create a separate form letter tool to collect these comments.
+- As a commenter, I want to be able to comment on other people’s comments so that I can have an open discussion on the issue and help the agency understand multiple sides to one issue.
+- As a commenter, I want to see popular discussions float to the top so I can see which parts of the rule is the most interesting or controversial. 
 
 ---
 

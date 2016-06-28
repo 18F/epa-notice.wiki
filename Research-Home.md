@@ -6,7 +6,7 @@ eRegulations is an open-source platform for making regulations easier to find, r
 
 **eRegulations Notice & Comment** is a new feature that allows the public to comment on Notices of Proposed Rulemaking in a structured and more precise way. This makes it easier for commenters to respond to specific issues in the rule — down to the paragraph level — and allows agencies to efficiently sort and organize those comments. 
 
-You can learn more about the history, features, and background of the eRegulations platform at eregs.github.io.
+[You can learn more about the history, features, and background of the eRegulations platform at eregs.github.io.](https://eregs.github.io/)
 
 Or, you can view the live Notice & Comment site! (link TBD by EPA’s comment period)
 

@@ -8,7 +8,7 @@ eRegulations is an open-source platform for making regulations easier to find, r
 
 [You can learn more about the history, features, and background of the eRegulations platform at eregs.github.io.](https://eregs.github.io/)
 
-Or, you can view the live Notice & Comment site! (link TBD by EPA’s comment period)
+Or, you can view the live Notice & Comment site at https://epa-notice.usa.gov/. 
 
 ### Notice & Comment Process
 

@@ -66,4 +66,22 @@ Many commenters appreciated the instructions to break down their comments becaus
 
 One consideration to keep in mind is that many of the users wanted to reference their own responses in other responses to link their whole comment together a little more. The comment headings worked great for this because commenters could say “please see our comments in topic 5 above.” The pilot’s citation approach was not as straightforward for this task.
 
+### Is the pilot easy to use? Answer: Generally, yes.
 
+#### We found 4 usability issues to look into:
+
+1. We should be more explicit about what the user is looking at.
+  - Some users didn’t notice the CFR tab or understand what kind of content they were seeing at first glance once they were inside the tab.
+  - There was a lot of confusion when the user first got to the “preamble introduction” landing page:
+    - _“Since I’m used to seeing it all at once, _[the whole rule]_ I’m feeling like I’m wondering if I’m looking at the right thing.”_
+    - _“Don’t see anything that tells me ‘this is the rule!’”_
+  - The tool can be overwhelming at first glance if you don’t know what you’re coming to look at. However, once you spend some time with it, it becomes easier to use. **We need to pay more attention to that first interaction with the tool to make onboarding easier.**
+
+2. We should clarify the difference between saving a response and submitting a comment.
+  - The distinction between the two phrases was hard to determine. Many users questioned if saving a response meant their comment was sent to EPA or not.
+
+3. We need to better understand user needs around navigation after saving a response. 
+  - What does the user expect once they’ve saved their comment? How to they get back to their spot in the rule?
+
+4. We shouldn’t automatically double space comments.
+  - We need to accommodate users who are copying a lot of text into the text box. We heard that copying and pasting 2 pages of a word doc into the textbox, became hard to organize when the pilot defaulted to double spacing the text.

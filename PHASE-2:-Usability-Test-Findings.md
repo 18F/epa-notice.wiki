@@ -58,3 +58,4 @@
   - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings) < You are here!
 - **Phase 3:** Success?
   - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan) 
+  - [Findings](https://github.com/18F/epa-notice/wiki/PHASE-3:-Findings)

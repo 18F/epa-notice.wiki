@@ -36,4 +36,8 @@ Although we had intended to speak to users both before and after the comment per
 
 First let’s take a look at the raw stats. Of the 31 total comments submitted to EPA, 17 were submitted through the pilot. That is a **54% usage rate**. 
 
-Analytics also show that some commenters came to check the site out early on in the comment period, but the vast majority of activity came very close to the end of the comment period when most people submitted their comments. [Shown below.]
+Analytics also show that some commenters came to check the site out early on in the comment period, but the vast majority of activity came very close to the end of the comment period when most people submitted their comments. _[Shown below.]_
+
+<img width="695" alt="Chart showing that 2 users filed comments on or around August 5 2016, while the other 15 are clustered on or after September 23, 2016. It also shows how many people previewed their comment during the comment period. There are many more x-es spread out over the timeline of previews than files." src="https://cloud.githubusercontent.com/assets/4267825/19656234/1bcaa276-99ed-11e6-9bd4-7596d60e2cab.png">
+
+This chart matches the behaviors we heard through user interviews. Most users said they took a look at the pilot early on in the comment period, but then either printed it out to mark up or created summaries to pass around their team. Once the decision was made (by the larger team) to write a comment, usually one person takes the lead in drafting the comment. That draft goes through various rounds of clearance before the main commenter gets the chance to submit/publish the final comment to EPA. Most of the commenters at that point came back to the pilot to break up their comments and submit.

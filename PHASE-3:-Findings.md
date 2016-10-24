@@ -187,4 +187,4 @@ Although the tool wasn’t perfect, it was usable. We were able to get something
   - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)
 - **Phase 3:** Success?
   - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan) 
-  - [User research findings during and after the comment period](https://github.com/18F/epa-notice/wiki/PHASE-3:-Findings) < You are here!
+  - [Findings](https://github.com/18F/epa-notice/wiki/PHASE-3:-Findings) < You are here!

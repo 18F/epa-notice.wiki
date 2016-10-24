@@ -93,3 +93,20 @@ One consideration to keep in mind is that many of the users wanted to reference 
 - One user experienced a series of errors in Internet Explorer. While trying to save a comment, the text of the response was not saved (or seemed to disappear), but the header seemed to exist. They were able to submit a list of blank headers to EPA. 
 - When commenting the section you are commenting on is no longer highlighted in the left-hand navigation. The top section (preamble introduction) is highlighted even if you are commenting on something else.
 
+### Is anything missing? Answer: We heard about 4 potential new features that could improve the user’s experience.
+
+**1. In-progress drafts and multi-session editing.**
+  - We heard that many commenters were intimidated by trying to compile and submit their comment all in one sitting. (This was corroborated by what the EPA rulewriters heard from commenters.)
+  - But, some commenters were fine with the experience as is: They liked the ability to submit commentary in chunks in case there wasn’t time to go back and keep commenting on more sections. 
+
+**2. Ability to tie responses together.**
+  - As mentioned above, users wanted the ability to easily reference other responses in their comment. And, people generally found the print version of the comment headings easy to reference compared to the pilot’s citations.
+
+**3. Space for general, overarching comments.**
+  - Many regulations have individual pieces but the sum of the whole is greater than the sum of the pieces. There are overarching parts of the regulation that many users wanted to comment on. Many users followed instructions from EPA to use the “SUMMARY” section of the rule, but that wasn’t an intuitive or explicit place to put overarching comments.
+  - Additionally, if something is missing from the rule, where do you comment? If there is no paragraph that talks about a specific issue, users have no paragraph to comment on.
+
+**4. Organization branding and qualifications.**
+  - We heard a lot of requests for a space that explains who the commenting organization is, why they are writing a comment, and potentially the ability to add some branding so the document looks more official.
+  - _“We would have liked a header. Would satisfy the concern of our leadership to explain who we are and this is an official [organization’s] comment.”_
+

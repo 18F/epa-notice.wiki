@@ -110,3 +110,14 @@ One consideration to keep in mind is that many of the users wanted to reference 
   - We heard a lot of requests for a space that explains who the commenting organization is, why they are writing a comment, and potentially the ability to add some branding so the document looks more official.
   - _“We would have liked a header. Would satisfy the concern of our leadership to explain who we are and this is an official [organization’s] comment.”_
 
+### Tying it back to our initial questions…
+**Will commenters break their comments down and use the pilot?**
+
+**YES!**
+- If commenters are using the pilot, how does it fit into their drafting/submitting process?
+  - **Mostly at the end.**
+- Do commenters want to use the pilot, or something similar, in the future?
+  - **Generally, yes.**
+- Is anything missing or impeding their ability to use the pilot?
+  - **Generally those who tried to use the pilot succeeded in submitting comments.** And, now we have feedback, and a list of things to work on for the next iteration of the tool.
+

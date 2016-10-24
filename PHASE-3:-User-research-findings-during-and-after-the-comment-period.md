@@ -168,3 +168,9 @@ Here is what the rulewriters expected before the comment period opened:
   - **Yes.**
 - Does this new format change the way people write comments for the better?
   - **Yes.**
+
+## Can we call this pilot a success?
+
+**Yes, but it’s not perfect.** We were able to successfully collect comments during the eManifest comment period for EPA.
+
+Although the tool wasn’t perfect, it was usable. We were able to get something out fast, people were able to use it, and now we have a list of areas to focus on for the next iteration of this tool.

@@ -149,5 +149,22 @@ Here is what the rulewriters expected before the comment period opened:
 
 #### EXPECTATION: Breaking up comments will help keep comments on track.
 
-** Yes, asking users to use the comment headings forced them to focus on specific issues.**
+**Yes, asking users to use the comment headings forced them to focus on specific issues.**
 - _Only issue:_ In having the response to the headings/sections as discrete organizing efforts, you can lose the context of the larger comment and the narrative effect commenters and rulewriters are used to.
+
+### Is anything missing?
+
+- Anonymous comments are hard to work with.
+  - The rulewriters mentioned that they were not quite sure how to deal with the anonymous comments that they have. It would be nice to be able to solicit more information from the commenters to better understand their perspective. Or determine if different comments were actually submitted by the same group.
+  - This matches with commenters asking for a spot to better explain themselves and their organization.
+
+### Tying it back to our questions…
+
+**Will this new comment format make the agency rulewriters’ work easier?**
+
+**YES!**
+
+- Does this new format, make it easier and faster to sort comments?
+  - **Yes.**
+- Does this new format change the way people write comments for the better?
+  - **Yes.**

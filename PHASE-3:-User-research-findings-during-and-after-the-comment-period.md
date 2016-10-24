@@ -174,3 +174,17 @@ Here is what the rulewriters expected before the comment period opened:
 **Yes, but it’s not perfect.** We were able to successfully collect comments during the eManifest comment period for EPA.
 
 Although the tool wasn’t perfect, it was usable. We were able to get something out fast, people were able to use it, and now we have a list of areas to focus on for the next iteration of this tool.
+
+---
+
+##### General background
+
+- **Phase 1:** Generative research 
+  - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan) 
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Findings)
+  - [Workshop with EPA results and user stories](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Workshop-results-and-user-stories) 
+- **Phase 2:** Testing the tool 
+  - [Findings](https://github.com/eregs/notice-and-comment/wiki/PHASE-2:-Usability-Test-Findings)
+- **Phase 3:** Success?
+  - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan) 
+  - [User research findings during and after the comment period](https://github.com/18F/epa-notice/wiki/PHASE-3:-User-research-findings-during-and-after-the-comment-period) < You are here!

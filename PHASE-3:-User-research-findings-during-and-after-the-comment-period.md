@@ -41,3 +41,29 @@ Analytics also show that some commenters came to check the site out early on in 
 <img width="695" alt="Chart showing that 2 users filed comments on or around August 5 2016, while the other 15 are clustered on or after September 23, 2016. It also shows how many people previewed their comment during the comment period. There are many more x-es spread out over the timeline of previews than files." src="https://cloud.githubusercontent.com/assets/4267825/19656234/1bcaa276-99ed-11e6-9bd4-7596d60e2cab.png">
 
 This chart matches the behaviors we heard through user interviews. Most users said they took a look at the pilot early on in the comment period, but then either printed it out to mark up or created summaries to pass around their team. Once the decision was made (by the larger team) to write a comment, usually one person takes the lead in drafting the comment. That draft goes through various rounds of clearance before the main commenter gets the chance to submit/publish the final comment to EPA. Most of the commenters at that point came back to the pilot to break up their comments and submit.
+
+### General impressions
+
+Generally speaking, we heard good feedback from commenters who used the pilot. 
+
+> “10/10. It was easy to do.”
+
+> “Modern looking. It enticed you to make comments.”
+
+> “I think you guys did a good job! We were always intimidated putting our comments into the EPA but this was so easy.”
+
+> “I personally think this is [...] the public sharing of the 21st century. You don’t have to come into city hall to make comments, you can comment from wherever you are.”
+
+> “Especially being able to comment with the text side by side. They [general public commenters] are going to read it, think about it, and type. That’s a great model for the public.”
+
+### Is this new comment format working for external users? Answer: Generally, yes.
+
+Many commenters appreciated the instructions to break down their comments because it organizes the rule into a set number of issues. But, having two different instructions on how to break down comments was confusing (i.e. “Comment headings” in the body of the text versus the links to comment on specific paragraphs or sections in the pilot). Especially since the links in the pilot didn’t match up with the comment headings that were requested in the paper copy.
+
+<img width="1075" alt="Image showing the two comment instructions side by side. One screenshot from the Federal Register that shows the section where the comment headings were explained, and one screenshot of the notice and comment pilot with links to comment on paragraphs." src="https://cloud.githubusercontent.com/assets/4267825/19656201/fc26e088-99ec-11e6-9a76-bf7a5f0f02a7.png">
+
+**Lesson learned: Consider choosing  one commenting instruction next time.** 
+
+One consideration to keep in mind is that many of the users wanted to reference their own responses in other responses to link their whole comment together a little more. The comment headings worked great for this because commenters could say “please see our comments in topic 5 above.” The pilot’s citation approach was not as straightforward for this task.
+
+

@@ -121,3 +121,33 @@ One consideration to keep in mind is that many of the users wanted to reference 
 - Is anything missing or impeding their ability to use the pilot?
   - **Generally those who tried to use the pilot succeeded in submitting comments.** And, now we have feedback, and a list of things to work on for the next iteration of the tool.
 
+## Findings: Internal staff
+
+### What did we want to learn from internal staff?
+
+**Will this new comment format make the agency rulewriters’ work easier?**
+- Does this new format, make it easier and faster to sort comments?
+- Does this new format change the way people write comments for the better?
+
+### Early expectations
+
+We spoke to the rule writers at EPA both before the comment period started (or at least before comments started coming in) and after it closed. We wanted to see what they expected from the new pilot and comment format and compare that to what happened once they received comments. 
+
+Here is what the rulewriters expected before the comment period opened:
+
+1. Indexing comments as they come in will be a huge asset to rulewriters.
+
+2. If commenters break up their comments as asked, it will help keep their comments on track.
+
+### We met these expectations!
+
+#### EXPECTATION: Indexing comments as they come in will be a huge asset to rulewriters.
+
+**Yes, the comments are easily sortable!**
+- Comments were easy to organize whether they came through the pilot or using the comment headers.
+- The rulewriters were asked to summarize the comments quickly in preparation for a meeting (right before they went on vacation). By using the new comment format, it was easy to summarize the comments quickly.
+
+#### EXPECTATION: Breaking up comments will help keep comments on track.
+
+** Yes, asking users to use the comment headings forced them to focus on specific issues.**
+- _Only issue:_ In having the response to the headings/sections as discrete organizing efforts, you can lose the context of the larger comment and the narrative effect commenters and rulewriters are used to.
